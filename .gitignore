@@ -1,0 +1,55 @@
+# --- Python / venv ---
+.venv/
+venv/
+env/
+.python-version
+
+# Bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+htmlcov/
+.tox/
+.nox/
+*.egg-info/
+*.egg
+dist/
+build/
+pip-wheel-metadata/
+
+# Virtualenv metadata (some tools)
+pip-log.txt
+
+# --- Secrets & local env ---
+.env
+.env.*
+!.env.example
+
+# --- OS ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Editors / IDE (локальные настройки; .cursor/ в репозитории оставляем) ---
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Локальные артефакты прогонов (раскомментируйте, если не коммитить tasks/output) ---
+# tasks/output/*-v*/
+# !tasks/output/README.txt
+
+# --- Временные файлы упаковки / Office ---
+~$*.docx
+~$*.doc
+*.tmp
+*.temp
+packed-output.docx
