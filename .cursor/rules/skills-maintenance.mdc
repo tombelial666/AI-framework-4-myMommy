@@ -1,0 +1,11 @@
+---
+description: Правки файлов навыков в .cursor/skills — формат SKILL.md
+globs: .cursor/skills/**/*.md
+alwaysApply: false
+---
+
+# Редактирование навыков
+
+- В корне каждой папки навыка — файл **`SKILL.md`** (так ожидает Cursor).
+- Сохраняй YAML frontmatter в начале файла: поля `name` и `description` на русском, кратко и по смыслу навыка.
+- Не переименовывай папки `th-01-*` … `th-10-*` и `teacher-history-orchestrator` без синхронного обновления ссылок в `README.md` и в этом репозитории.
