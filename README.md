@@ -296,7 +296,6 @@ tasks/
       withoutF/          ← не внутри withF/
       withF/
       withFThenWithoutF/ ← только если исходник из input/both/
-samples/
 tools/docx-ooxml-pack/
 ```
 
@@ -357,7 +356,6 @@ AI-framework-4-myMommy/
     output/
       README.txt
       <OUT_ID>/                     ← slug от имени исходника + -vN; внутри withoutF/ и/или withF/ и при both/ withFThenWithoutF/
-  samples/                           ← примеры (по желанию)
   tools/
     docx-ooxml-pack/
       Pack-Docx.ps1                  ← только для явной сборки .docx из OOXML
